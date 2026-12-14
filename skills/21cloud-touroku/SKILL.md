@@ -73,7 +73,7 @@ description: どの物件でも、販売図面と写真から 21Cloud（sfa.cent
 
 ## B. 登録（21Cloud に入れる）
 
-前提：依頼者が `起動_21cloud.ps1` を実行し、Edge（デバッグポート 9222）で 21Cloud にログイン済み。
+前提：依頼者が `起動_21cloud.ps1`（Windows）または `起動_21cloud_mac.command`（Mac）を実行し、自動操作用のブラウザ（デバッグポート 9222）で 21Cloud にログイン済み。Mac で依頼者の普段使いの Chrome は開かない。
 
 0. 最初に `check.py` を実行し、NG の住戸は飛ばしてログに「準備NG」と書く。
    - `skills/21cloud-touroku/項目対応表.json` があれば読む。

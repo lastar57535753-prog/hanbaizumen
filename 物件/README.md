@@ -34,6 +34,25 @@ Claude Code で次のように打ちます。
    ```
 → 登録・写真・コメント・出稿まで自動で進みます。結果は `物件/21cloud登録ログ.md` に残ります。
 
+## Mac で使うとき
+やることは同じです。違うのは「3. 登録」の1だけです。
+
+1. 最初の1回だけ、ターミナルで次を実行します。
+   ```
+   cd ~
+   git clone -b claude/happy-archimedes-g1g1nb https://github.com/lastar57535753-prog/hanbaizumen.git
+   pip3 install playwright pillow
+   ```
+2. 登録のたびに、ターミナルで次を実行します。
+   ```
+   cd ~/hanbaizumen
+   bash skills/21cloud-touroku/起動_21cloud_mac.command
+   ```
+   - Edge が入っていれば Edge、無ければ自動操作専用のブラウザ（Chromium）が開きます。
+   - 普段使いの Chrome は使いません。
+   - 開いたブラウザで 21Cloud にログインし、ターミナルに戻って Enter を押すと Claude Code が起動します。
+3. あとは Windows と同じく `/21cloud-junbi` → `/21cloud-touroku` です。
+
 ## 決まりごと（自動で守ります）
 - 数値は販売図面の値で入れる。図面に無い数値は空欄。
 - 透かし・他社ロゴの入った写真は使わない。
