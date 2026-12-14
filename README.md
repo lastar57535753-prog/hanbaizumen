@@ -4,6 +4,8 @@
 
 | ディレクトリ | 中身 |
 |---|---|
+| `skills/21cloud-touroku/` | 21Cloud 登録・出稿の自動化（どの物件でも使える）。使い方は `物件/README.md` |
+| `物件/` | 21Cloud に登録する物件の資料と写真を置く場所 |
 | `skills/property-mysoku-generator/` | 販売図面スキル本体（A4横1枚）。これを配れば単体で動く |
 | `pictograms/` | ピクトグラム275点のマスター（SVG＋PNG＋一覧） |
 | `scripts/` | 素材の作り直しと確認用のツール |
