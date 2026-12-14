@@ -6,6 +6,7 @@ description: どの物件でも、販売図面と写真から 21Cloud（sfa.cent
 # 21Cloud 物件登録（汎用版）
 
 物件1件＝フォルダ1つ。流れは **準備（データを作る）→ 登録（21Cloudに入れる）** の2段階。
+依頼者が販売図面だけ渡したときは `/21cloud <PDF>` で、フォルダ作りから出稿まで通しで行う（`.claude/commands/21cloud.md`）。
 
 ```
 物件/<マンション名>/<住戸>/          ← 1住戸のフォルダ（住戸が1つなら <マンション名>/ 直下でもよい）
@@ -23,6 +24,7 @@ description: どの物件でも、販売図面と写真から 21Cloud（sfa.cent
 | スクリプト | 役割 |
 |---|---|
 | `prepare_photos.py <json> --sheet` | 写真を掲載順・長辺2560px以下に整え、`upload_file` を埋め、確認用一覧を作る |
+| `browser.py [--check]` | 自動操作用ブラウザ（9222）を開き、依頼者のログインを待つ（Windows/Mac 共通） |
 | `check.py [フォルダ or json]` | 文字数・禁止語・出典・写真・透かし確認の検査。NGがあれば終了コード1 |
 | `c21.py shot/fields/set/click/read/comments` | 21Cloud 画面の操作（詳しくは c21.py の先頭） |
 | `upload_photos.py <json> --discover / --save` | 画像登録モーダルに写真・カテゴリ・コメントを入れる |
